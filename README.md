@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,665](https://img.shields.io/badge/commits-1%2C665-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 184](https://img.shields.io/badge/pull_requests_merged-184-0E7C66?logo=github&logoColor=white)
+![commits: 1,670](https://img.shields.io/badge/commits-1%2C670-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 185](https://img.shields.io/badge/pull_requests_merged-185-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,061 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C061_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 604 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-604_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,062 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C062_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 608 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-608_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 121,862](https://img.shields.io/badge/lines_of_code-121%2C862-1D4ED8)
-![source files: 1,470](https://img.shields.io/badge/source_files-1%2C470-1D4ED8)
-![routes: 203](https://img.shields.io/badge/routes-203-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 122,777](https://img.shields.io/badge/lines_of_code-122%2C777-1D4ED8)
+![source files: 1,494](https://img.shields.io/badge/source_files-1%2C494-1D4ED8)
+![routes: 206](https://img.shields.io/badge/routes-206-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 460](https://img.shields.io/badge/server_functions-460-1D4ED8)
+![server functions: 467](https://img.shields.io/badge/server_functions-467-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,10 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Release Notes page: every feature, update, bug fix and chore since the
+  first commit in one table, with who made each change, a search box and Type
+  and Year filters. Commit counts, in total and per author, sit above the
+  table.
 - ✨ Public demo mode: the demo opens without a sign-in. Settings > Account
   shows a "Public demo" notice in place of the name picker, explaining that the
   data is made up and shared by every visitor.
