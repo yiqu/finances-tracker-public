@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,656](https://img.shields.io/badge/commits-1%2C656-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 180](https://img.shields.io/badge/pull_requests_merged-180-0E7C66?logo=github&logoColor=white)
+![commits: 1,658](https://img.shields.io/badge/commits-1%2C658-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 181](https://img.shields.io/badge/pull_requests_merged-181-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,057 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C057_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 599 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-599_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,058 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C058_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 600 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-600_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -158,6 +158,8 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Dark mode: the add and edit windows for expenses, income entries, savings
+  deposits and tags have a darker background in place of the washed-out gray.
 - 🔄 Alternating row colors in tables are on by default. A saved choice is kept.
 - 🔄 Dashboard look back: a short formula beside each row, and an even split
   between the chart and the figures on wide screens.
