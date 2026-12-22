@@ -45,7 +45,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 ## Demo
 
-https://qu-finances-demo.vercel.app
+https://qu-finances-tracker-demo.vercel.app
 
 ## Release notes
 
