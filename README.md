@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,658](https://img.shields.io/badge/commits-1%2C658-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 181](https://img.shields.io/badge/pull_requests_merged-181-0E7C66?logo=github&logoColor=white)
+![commits: 1,663](https://img.shields.io/badge/commits-1%2C663-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 183](https://img.shields.io/badge/pull_requests_merged-183-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,058 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C058_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 600 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-600_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,060 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C060_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 603 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-603_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,8 +91,8 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 121,549](https://img.shields.io/badge/lines_of_code-121%2C549-1D4ED8)
-![source files: 1,464](https://img.shields.io/badge/source_files-1%2C464-1D4ED8)
+![lines of code: 121,861](https://img.shields.io/badge/lines_of_code-121%2C861-1D4ED8)
+![source files: 1,470](https://img.shields.io/badge/source_files-1%2C470-1D4ED8)
 ![routes: 203](https://img.shields.io/badge/routes-203-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 460](https://img.shields.io/badge/server_functions-460-1D4ED8)
@@ -172,6 +172,13 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Dark mode: chart text that was hard to read is now readable. This covers
+  the labels, axis text and hover cards of the dashboard pie, radar and bar
+  charts, the year, day and month bar charts, the savings pies, the category
+  radar and the expense trend chart.
+- 🐛 On a phone, the labels of the dashboard's category pie and budget radar no
+  longer run off the sides of the chart. Both charts leave room for their
+  labels, and a very long name is shortened with "…".
 - 🐛 Stacked filters and summary cards had no gap between them on narrow
   screens.
 - 🐛 Expenses page crashed when sorting by Modifier.
