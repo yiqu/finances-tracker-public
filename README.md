@@ -1,9 +1,17 @@
 # Ledger
 
-Ledger is a personal finance tracker for a household. It records every expense,
-income entry and savings deposit, sets budgets against them, and turns the
-numbers into a dashboard that answers three questions: where did the money go,
-are we on budget, and how does this year compare with the last ones.
+Ledger is Kevin's own take on finances: a personal money tracker, built and
+shaped by Kevin one feature at a time since October 2023.
+
+It keeps every expense, income entry and savings deposit in one place, sets
+budgets against them, and turns the numbers into a dashboard that answers the
+questions that matter at home: where did the money go, are we on budget, and
+how does this year compare with the last ones?
+
+## About this repository
+
+> **The real Ledger repository is private. This one is public for tracking
+> purposes and PR purposes only.**
 
 This repository holds the project overview and the release notes only. The
 application's source code is private and is never published here.
@@ -41,205 +49,470 @@ https://qu-finances-demo.vercel.app
 
 ## Release notes
 
-Newest first. Each month lists what is new, what was improved and what was
-fixed.
+Newest first, all the way back to the first commit.
+
+| | |
+| --- | --- |
+| ✨ | New feature |
+| 🔄 | Update or improvement |
+| 🐛 | Bug fix |
+| 📦 | Chore (package updates) |
 
 ### December 2026
 
-**New**
-
-- Phone layout: every page fits a phone screen with no sideways scrolling. The
-  navigation opens as an overlay drawer, tables and money flow charts scroll
-  inside their own area, the month picker shows pictures only, and forms no
-  longer zoom the page in on an iPhone. The desktop layout is unchanged.
-- Install Ledger as an app: add it to a phone's home screen or install it from
-  a desktop browser, and it opens in its own window.
-- "Wrap table cell text" setting in Settings > Table: long cell text wraps onto
-  more lines instead of being cut off. Off by default.
-- The phone navigation shows the current month's spending, savings and income
+- ✨ Phone layout: every page fits a phone screen with no sideways scrolling.
+  The navigation opens as an overlay drawer, tables and money flow charts
+  scroll inside their own area, the month picker shows pictures only, and forms
+  no longer zoom the page in on an iPhone. The desktop layout is unchanged.
+- ✨ Install Ledger as an app: add it to a phone's home screen or install it
+  from a desktop browser, and it opens in its own window.
+- ✨ "Wrap table cell text" setting in Settings > Table: long cell text wraps
+  onto more lines instead of being cut off. Off by default.
+- ✨ The phone navigation shows the current month's spending, savings and income
   against budget, above the figures for the year.
-- Year in review report under Dashboard > Reports: gold, silver and bronze
+- ✨ Year in review report under Dashboard > Reports: gold, silver and bronze
   banners for the top three of each section, standout expenses, a Filters
   dialog, annual income against output, money flow charts, monthly budget
   indicators and budget guidance.
-- Budget track record on the dashboard: a thumbs up or down per budget for each
-  of the last 5 to 20 years. It replaces the Look Ahead section.
-- Tags for expenses, income entries and savings deposits, with a Tags page and
-  a detail page per tag (edit, delete and per-tab filters).
-- Savings deposit detail page. Deposit amounts across the app link to it.
-- Savings deposits now record a time as well as a date.
-- Notes: quick expire, and a detail page for each note.
-- Settings redesign with its own navigation: Account, Defaults, Appearance,
+- ✨ Budget track record on the dashboard: a thumbs up or down per budget for
+  each of the last 5 to 20 years. It replaces the Look Ahead section.
+- ✨ Tags for expenses, income entries and savings deposits, with a Tags page
+  and a detail page per tag (edit, delete and per-tab filters).
+- ✨ Savings deposit detail page. Deposit amounts across the app link to it.
+- ✨ Savings deposits now record a time as well as a date.
+- ✨ Notes: quick expire, and a detail page for each note.
+- ✨ Settings redesign with its own navigation: Account, Defaults, Appearance,
   Table, Dates and Admin pages.
-- Table and date preferences (lines, stripes, date formats) saved per user.
-- Table sorts saved per user, with a "Saved sorts" list in Settings > Table.
-- Default account and payment method saved per user.
-- Google sign-in, with the signed-in account and session expiry in the account
-  menu.
-- Admin page to sign everybody out, with the last login and last seen time per
-  user.
-- "Years" dropdowns (5 to 30) on Annual Income Summary and Income vs Budget.
-- Sortable Income Account List.
-- Expense counts on the Accounts and Categories summaries link to the matching
-  filtered Expenses view.
-- "Clear filters" button on Savings All Transactions and All Income.
-- Dialog save buttons show a spinner until the dialog closes.
-
-**Improved**
-
-- Alternating row colors in tables are on by default. A saved choice is kept.
-- Dashboard look back: a short formula beside each row, and an even split
+- ✨ Table and date preferences (lines, stripes, date formats) saved per user.
+- ✨ Table sorts saved per user, with a "Saved sorts" list in Settings > Table.
+- ✨ Default account and payment method saved per user.
+- ✨ Google sign-in, with the signed-in account and session expiry in the
+  account menu.
+- ✨ Admin page to sign everybody out, with the last login and last seen time
+  per user.
+- ✨ "Years" dropdowns (5 to 30) on Annual Income Summary and Income vs Budget.
+- ✨ Sortable Income Account List.
+- ✨ Expense counts on the Accounts and Categories summaries link to the
+  matching filtered Expenses view.
+- ✨ "Clear filters" button on Savings All Transactions and All Income.
+- ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Alternating row colors in tables are on by default. A saved choice is kept.
+- 🔄 Dashboard look back: a short formula beside each row, and an even split
   between the chart and the figures on wide screens.
-- Reports: money flow charts name the accounts they leave out.
-- Hover cards open above the row for expense comments and on the dashboard
+- 🔄 Reports: money flow charts name the accounts they leave out.
+- 🔄 Hover cards open above the row for expense comments and on the dashboard
   summary.
-- Date details popover restyled: relative time first, then Eastern and UTC.
-- Every column of the Expenses table can be sorted.
-- Narrower Tags and Account columns in the Expenses table.
-- Compact mode also shrinks the Tags tab row, and every main page has the same
-  tab row.
-- Sign-ins last longer before asking again.
-- Charts and form validation moved to the latest major versions of their
+- 🔄 Date details popover restyled: relative time first, then Eastern and UTC.
+- 🔄 Every column of the Expenses table can be sorted.
+- 🔄 Narrower Tags and Account columns in the Expenses table.
+- 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
+  same tab row.
+- 🔄 Sign-ins last longer before asking again.
+- 🐛 Stacked filters and summary cards had no gap between them on narrow
+  screens.
+- 🐛 Expenses page crashed when sorting by Modifier.
+- 🐛 Filter rows changed height, and moved the table, when a filter was turned
+  on.
+- 🐛 Settings content shifted when moving between sections.
+- 🐛 Editing an account without a category failed instead of asking for one.
+- 🐛 Income account names that differ only by upper or lower case are now
+  blocked.
+- 🐛 Expense filter links with malformed ids no longer break the page.
+- 🐛 Default account and payment method were shared between users.
+- 🐛 Removed links to a retired income entry edit page.
+- 📦 Charts and form validation moved to the latest major versions of their
   libraries.
-
-**Fixed**
-
-- Stacked filters and summary cards had no gap between them on narrow screens.
-- Expenses page crashed when sorting by Modifier.
-- Filter rows changed height, and moved the table, when a filter was turned on.
-- Settings content shifted when moving between sections.
-- Editing an account without a category failed instead of asking for one.
-- Income account names that differ only by upper or lower case are now blocked.
-- Expense filter links with malformed ids no longer break the page.
-- Default account and payment method were shared between users.
-- Removed links to a retired income entry edit page.
+- 📦 Package updates.
 
 ### November 2026
 
-**New**
-
-- All Income tab: every income entry in one searchable, sortable and paged
+- ✨ All Income tab: every income entry in one searchable, sortable and paged
   table, with an income source filter.
-- Savings All Transactions tab: search, account and type filters, and paging.
-- Dashboard summary: a whole-year view next to the month views.
-- Dashboard summary: sortable Income Entries and Savings Deposits tables.
-- Dashboard multi-year chart: year-range dropdown and a totals table with a
+- ✨ Savings All Transactions tab: search, account and type filters, and paging.
+- ✨ Dashboard summary: a whole-year view next to the month views.
+- ✨ Dashboard summary: sortable Income Entries and Savings Deposits tables.
+- ✨ Dashboard multi-year chart: year-range dropdown and a totals table with a
   percent change column and a saved sort.
-- Dashboard Spending by Category tables: a Modifier column.
-- Autofill chips also fill the time of day of the matched expense.
-- Visitor log page with a map and a table of page visits.
-- Sign-in form that browsers can save and autofill.
-
-**Improved**
-
-- Dashboard and Expenses pages load faster: fewer database queries and smaller
-  responses.
-- Savings page loads much less data per row.
-- Dashboard chart tooltips are wider, stay on screen and are no longer see
+- ✨ Dashboard Spending by Category tables: a Modifier column.
+- ✨ Autofill chips also fill the time of day of the matched expense.
+- ✨ Visitor log page with a map and a table of page visits.
+- ✨ Sign-in form that browsers can save and autofill.
+- 🔄 Dashboard and Expenses pages load faster: fewer database queries and
+  smaller responses.
+- 🔄 Savings page loads much less data per row.
+- 🔄 Dashboard chart tooltips are wider, stay on screen and are no longer see
   through.
-- Dashboard year charts label the y-axis with the series that sets its scale.
-- Source icons in the income source and savings account filters.
-- Income tables show amounts in the regular text color.
+- 🔄 Dashboard year charts label the y-axis with the series that sets its scale.
+- 🔄 Source icons in the income source and savings account filters.
+- 🔄 Income tables show amounts in the regular text color.
+- 📦 Package updates.
 
 ### October 2026
 
-**New**
-
-- Add a new account inline while adding an expense, a savings deposit or an
+- ✨ Add a new account inline while adding an expense, a savings deposit or an
   income entry, including in Multi Add.
-- Multi Add carries the previous row's date into each new row.
-- Dashboard: an Output metric, net cards, and look back and look ahead updates.
-- Incomes table: a Rate Per Hour column.
-- The app version popover shows the open database connections.
-
-**Improved**
-
-- Much shorter cold starts after a deployment or a quiet period.
-- Dashboard category rows: centered figures, striped rows and a border on
+- ✨ Multi Add carries the previous row's date into each new row.
+- ✨ Dashboard: an Output metric, net cards, and look back and look ahead
+  updates.
+- ✨ Incomes table: a Rate Per Hour column.
+- ✨ The app version popover shows the open database connections.
+- 🔄 Much shorter cold starts after a deployment or a quiet period.
+- 🔄 Dashboard category rows: centered figures, striped rows and a border on
   hover.
-- Edit dialogs follow the dialog or popover display preference.
-- Cleaner timing data in performance monitoring.
-
-**Fixed**
-
-- A summary email with no recipient set is skipped instead of reported as a
+- 🔄 Edit dialogs follow the dialog or popover display preference.
+- 🔄 Cleaner timing data in performance monitoring.
+- 🐛 A summary email with no recipient set is skipped instead of reported as a
   failure.
+- 📦 Package updates.
 
 ### September 2026
 
-**Improved**
-
-- Summary emails: breakdowns grouped by account, selected payment methods in
+- 🔄 Summary emails: breakdowns grouped by account, selected payment methods in
   their own sections, a capped spending breakdown, restyled headings, and
   lighter markup so mail clients stop clipping the message.
-- Budget progress: the window readout counts completed days, and a single bar
+- 🔄 Budget progress: the window readout counts completed days, and a single bar
   is drawn when the period is the whole budget window.
+- 📦 Package updates.
 
 ### August 2026
 
-**New**
-
-- Moved the app from Remix 2 and React 18 to React Router 7 and React 19, on a
-  newer build tool.
-- Weekly, previous-month and quarterly year-to-date summary emails. The weekly
-  email lists each category's expenses.
-- Expense details page reworked: insights, charts and a comment timeline.
-- "Paid from savings" expense filter, linked from the Range Insights cards.
-- Savings summary shows month-to-date deposits and withdrawals.
-- Dashboard look back: a total spent row that includes money paid out of
+- ✨ Weekly, previous-month and quarterly year-to-date summary emails. The
+  weekly email lists each category's expenses.
+- ✨ Expense details page reworked: insights, charts and a comment timeline.
+- ✨ "Paid from savings" expense filter, linked from the Range Insights cards.
+- ✨ Savings summary shows month-to-date deposits and withdrawals.
+- ✨ Dashboard look back: a total spent row that includes money paid out of
   savings, a Savings Spent row, and a this-year against last-year split bar.
-- The period's own dates are shown beside the period bar.
-- Updated current-year charts on the dashboard.
-- Autofill suggestion chips show the account's category logo.
-- Error and performance monitoring across the app.
-
-**Improved**
-
-- One shared budget progress bar everywhere. The part over budget is drawn as a
-  darker tail.
-- Autofill suggestions are ordered by how close they are to the day of the
+- ✨ The period's own dates are shown beside the period bar.
+- ✨ Updated current-year charts on the dashboard.
+- ✨ Autofill suggestion chips show the account's category logo.
+- ✨ Error and performance monitoring across the app.
+- 🔄 Moved the app from Remix 2 and React 18 to React Router 7 and React 19, on
+  a newer build tool.
+- 🔄 One shared budget progress bar everywhere. The part over budget is drawn as
+  a darker tail.
+- 🔄 Autofill suggestions are ordered by how close they are to the day of the
   month.
-- Searching the Expenses table keeps the other filters.
-- Annual income summary loads with two database queries instead of ten.
-- Refreshed figures on the Metadata page.
-
-**Fixed**
-
-- Savings Accounts Summary showed a balance of -$0.00.
-- Multi Add > Recently Added was missing the modifier avatar.
-- The version popover failed when deployment details were not available.
+- 🔄 Searching the Expenses table keeps the other filters.
+- 🔄 Annual income summary loads with two database queries instead of ten.
+- 🔄 Refreshed figures on the Metadata page.
+- 🐛 Savings Accounts Summary showed a balance of -$0.00.
+- 🐛 Multi Add > Recently Added was missing the modifier avatar.
+- 🐛 The version popover failed when deployment details were not available.
+- 📦 Package updates, including TypeScript 6 and Vite 8.
 
 ### July 2026
 
-**New**
-
-- Dashboard rework: month, year and look-around overview, pace cards with the
+- ✨ Dashboard rework: month, year and look-around overview, pace cards with the
   projection formula spelled out, a "Last 5 years" cumulative spending section
   and metric dropdowns on the cumulative charts.
-- Expenses table: quick filters and an advanced filter dialog.
-
-**Improved**
-
-- The add-expense dialog opens faster: accounts, income sources and savings
+- ✨ Expenses table: quick filters and an advanced filter dialog.
+- 🔄 The add-expense dialog opens faster: accounts, income sources and savings
   accounts are cached and loaded ahead of time.
-- Account and payment method lists sort without regard to upper or lower case.
-
-**Fixed**
-
-- Adding two expenses in a row could submit twice.
+- 🔄 Account and payment method lists sort without regard to upper or lower
+  case.
+- 🐛 Adding two expenses in a row could submit twice.
+- 📦 Package updates.
 
 ### June 2026
 
-**New**
-
-- Multi Add page: add batches of expenses, savings deposits and income entries
-  in one save, with a Recently Added view.
-- Autofill suggestions for savings deposits, based on the amount, including on
-  Multi Add savings rows.
-- Budget Planner page for spending, savings and income budgets, with totals.
-- Left navigation summaries open in popovers with period dates, a percent row
+- ✨ Multi Add page: add batches of expenses, savings deposits and income
+  entries in one save, with a Recently Added view.
+- ✨ Autofill suggestions for savings deposits, based on the amount, including
+  on Multi Add savings rows.
+- ✨ Budget Planner page for spending, savings and income budgets, with totals.
+- ✨ Left navigation summaries open in popovers with period dates, a percent row
   and animated bars.
+- ✨ Page notes: add a note to a page with a severity and a date window, and
+  manage them all from a Notes page.
+- ✨ Budgets tabs on the Categories, Savings and Income pages, with a
+  year-by-year overview and thumbs up or down.
+- ✨ All-time overview and date range insights on Accounts, plus an all-time
+  overview on each account's page.
+- ✨ Range insights and stat cards on Categories.
+- ✨ Autofill suggestions when adding an expense, based on the amount, including
+  the matching payment method.
+- ✨ Income annual summary shows the budget and a progress bar, with a breakdown
+  per month and source.
+- ✨ Savings budget breakdown table.
+- 🔄 Compact mode uses a smaller font in tables.
+- 🔄 Budget setup pages group budgets into collapsible years.
+- 🔄 Budget text turns amber as spending gets close to the budget.
+- 🔄 Dark mode polish across charts, chips and highlights.
+- 🔄 Compact mode covers tabs, dialogs, inputs, dropdowns and icons.
+- 🔄 Faster budget and summary pages through parallel loading and tuned database
+  indexes.
+- 🐛 A $0 budget counts as a real budget instead of "not set".
+- 🐛 Budget months and the current year follow Eastern time.
+- 📦 Package updates.
 
-**Improved**
+### May 2026
 
-- Compact mode uses a smaller font in tables.
+- ✨ Savings page: summary stats and a pie chart of transactions by account.
+- ✨ Choose whether add and edit forms open as a dialog or a popover.
+- ✨ Expenses table: label rows between groups, with a breakdown.
+- 🔄 Category list: new display, filtering and more sorting.
+- 🔄 Category budget and savings budget displays reworked.
+- 🔄 Tables display better on small screens.
+- 📦 Package updates.
+
+### April 2026
+
+- 🔄 Budget progress bars work when a whole year is selected.
+- 🔄 Category tables handle categories linked to a savings account.
+- 🔄 More category sorting.
+- 🐛 Collapsed left navigation display.
+- 📦 Upgraded to MUI 9, plus other package updates.
+
+### March 2026
+
+- ✨ Login page.
+- ✨ Accounts landing page has a table, with filtering and sorting.
+- ✨ Search options on tables, with a filter reset.
+- ✨ Sorting for the category list, which now shows on one page.
+- 🔄 Slimmer progress bars and border lines on the dashboard.
+- 🔄 Database indexes updated.
+- 📦 Package updates.
+
+### February 2026
+
+- ✨ Transfer money between savings accounts.
+- ✨ Year-to-date figures in the savings table.
+- ✨ More seasonal header logos.
+- 🔄 Tables have colored column headers and grid lines.
+- 🔄 Dialog sizes adjusted.
+- 🐛 Adding several entries in a row.
+- 📦 Package updates.
+
+### January 2026
+
+- ✨ Link a savings account to a category, and see spending paid from savings
+  apart from the rest.
+- ✨ Savings budgets on the summary pages.
+- ✨ Regular expenses in the summary and budgets sections.
+- ✨ Income count badge in the left navigation.
+- ✨ Dashboard tables that open on hover.
+- 🔄 Income summary table covers more years, and its numbers are links.
+- 🔄 Time remaining on the dashboard is shown in days and hours.
+- 🔄 More compact page layout and dashboard summary.
+- 🔄 A budget can be set to $0.
+- 📦 Package updates.
+
+### December 2025
+
+- ✨ Dashboard Reports: spending by category, and the top accounts in each
+  category.
+- ✨ Dashboard countdown of the time left in the period.
+- 🔄 Category annual table updates.
+- 📦 Package updates.
+
+### November 2025
+
+- 📦 Package updates.
+
+### October 2025
+
+- ✨ Budgets page that lists every budget. The earlier page became the summary.
+- ✨ More sortable columns on the Expenses table.
+- ✨ New category and payment method logos.
+- 🔄 New date format and column sizes in the Expenses table.
+- 🐛 Date added display.
+- 📦 Package updates.
+
+### September 2025
+
+- ✨ Shows who added each expense.
+- ✨ Sorting on the Expenses page.
+- ✨ Budget overlay on the dashboard radar chart.
+- 🔄 More database indexes.
+- 🐛 A comment containing a comma was split into several comments.
+- 🐛 Table columns on the account details page.
+- 📦 Package updates.
+
+### August 2025
+
+- ✨ Home goods category image.
+- 🔄 Database indexes updated.
+- 🐛 Accounts table display, and category links on the account details page.
+- 📦 Package updates.
+
+### July 2025
+
+- 🔄 The expense count in the left navigation covers the current month only.
+- 📦 Package updates.
+
+### June 2025
+
+- ✨ Budgets summary: budgets compared with projected income.
+- ✨ Hotels category icon.
+- 🔄 Categories without expenses are listed too.
+- 🐛 Column mix-up in the category summary tables.
+- 📦 Package updates.
+
+### May 2025
+
+- ✨ Export expenses to CSV.
+- ✨ Flights category icon.
+- 📦 Package updates.
+
+### April 2025
+
+- ✨ Dashboard charts: spending by day, radar and pie.
+- 🔄 Charts show a message when there is no data.
+- 🐛 Category budget bar for past, present and future periods.
+- 🐛 Frequency selection on the Accounts page.
+- 🐛 Eastern time date issue.
+- 📦 Upgraded to MUI 7, plus other package updates.
+
+### March 2025
+
+- ✨ Accounts landing page.
+- ✨ Add expenses, income and savings deposits right from the dashboard.
+- ✨ Greeting message at the top of the page.
+- ✨ All deposits table on the savings details page.
+- ✨ Icons for income sources and more categories.
+- 🔄 Savings transactions follow the date range selector.
+- 🔄 Income summary and details reworked.
+- 🐛 Older income entries were missing, and an income total was wrong.
+- 📦 Package updates.
+
+### February 2025
+
+- ✨ Dialog for adding income entries.
+- ✨ Edit and delete from the savings transactions table.
+- ✨ Shake animation in the expense dialog.
+- 🔄 New expense form and add dialogs reworked, with a new look.
+- 🔄 Dashboard links keep the selected date range.
+- 🔄 Category details can include accounts with no expenses.
+- 🐛 Error caused by a missing id when saving.
+- 🐛 Payment method link in the savings transactions table.
+- 📦 Package updates.
+
+### January 2025
+
+- ✨ Budgets overview: spending, savings and income in one table, with summary
+  rows and hover cards.
+- ✨ Regular expenses budget.
+- ✨ Add a comment while adding an expense.
+- ✨ App version and deployment status in the left navigation.
+- ✨ Scroll to top button.
+- ✨ Budget progress bar on category details.
+- 🔄 Category pages reworked.
+- 🐛 The dashboard budget total left out categories without expenses.
+- 🐛 The budget list included budgets from other months and years.
+- 📦 Package updates.
+
+### December 2024
+
+- ✨ New dashboard summary with overview numbers, income and savings deposits.
+- ✨ Budgets for savings accounts and income.
+- ✨ Budgets page.
+- ✨ Dialog for adding savings deposits, including several in a row.
+- ✨ Search expenses by category.
+- ✨ Seasonal logos in the header.
+- 🔄 Dashboard month header, progress bars and tables restyled, with better
+  sizing on small screens.
+- 🔄 Error screens on more pages.
+- 🐛 Some expenses were counted more than once.
+- 🐛 Date display fixes.
+- 📦 Package updates.
+
+### November 2024
+
+- ✨ Recent page on the dashboard with the latest activity.
+- ✨ Start of the accounts summary.
+- 🔄 Dashboard rework, with colored numbers and responsive layout.
+- 🔄 Add and edit forms for income and savings reworked.
+- 🐛 Editing an entry did not fill in the amount.
+- 📦 Upgraded to Prisma 6, plus other package updates.
+
+### October 2024
+
+- ✨ Category budgets: add, edit and delete, with progress bars.
+- ✨ Budget progress on the dashboard and in the category summary, including a
+  full-year view.
+- ✨ Month progress bar on the dashboard.
+- 🔄 Dashboard data streams in as it loads.
+- 🐛 Time display fix.
+- 📦 Upgraded to MUI 6, plus other package updates.
+
+### September 2024
+
+- ✨ Category summary page.
+- 🔄 Category editing and page titles.
+- 🐛 Average count in the summary.
+- 🐛 Server rendering issues.
+- 📦 Package updates.
+
+### August 2024
+
+- ✨ Savings account details, summary and entry editing.
+- ✨ Payment methods: set them up, link them to savings accounts and show them
+  on expenses.
+- ✨ Dashboard summary by date range, with an expense table.
+- 🐛 Editing an expense did not fill in the account and payment method.
+- 🐛 Payment method missing from the account's expense table.
+- 🐛 Editing savings entries.
+- 📦 Package updates.
+
+### July 2024
+
+- ✨ Income: sources, entries and a summary with year-to-date share.
+- ✨ Savings: account list, with add and edit.
+- ✨ Account details tabs.
+- ✨ Dialogs for adding entries.
+- ✨ Search covers more fields.
+- 🔄 New layout, theme colors and page transitions.
+- 🔄 Categories shown as a table.
+- 🐛 Income dialog, database and server rendering fixes.
+- 📦 Package updates.
+
+### May 2024
+
+- ✨ More category logos.
+- 📦 Package updates.
+
+### March 2024
+
+- ✨ Treemap chart.
+- ✨ More category logos and extra details on accounts.
+- 📦 Package updates.
+
+### February 2024
+
+- ✨ Category details page, with logos for categories.
+- ✨ Category editing.
+- 🔄 New fonts, colors, icons and textured backgrounds.
+- 🔄 Account links include the account name.
+- 📦 Package updates.
+
+### January 2024
+
+- ✨ Accounts table and account details page, with search and paging.
+- ✨ First version of categories.
+- ✨ Comment counts on expenses.
+- 🔄 Year selection reworked, and loading indicators on the expense table.
+- 🐛 Date and time zone fixes.
+- 🐛 Editing expenses from the account details page.
+- 📦 Package updates.
+
+### December 2023
+
+- ✨ Expense chart with a year dropdown and full-year view.
+- ✨ Comments on expenses.
+- 🔄 Dialog for adding entries reworked, with loading states.
+- 🐛 Date range now includes its last day, plus other date fixes.
+- 📦 Package updates.
+
+### November 2023
+
+- ✨ First running version of the app.
+- ✨ Messages for empty lists.
+- 🔄 The left navigation remembers whether it is open or closed.
+- 🔄 Toolbar and background updates.
+- 📦 Package updates.
+
+### October 2023
+
+- ✨ Project started on October 14: first data models and server functions for
+  accounts and expenses.
