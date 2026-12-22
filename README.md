@@ -1,5 +1,27 @@
 # Ledger
 
+![React Router: 7.18](https://img.shields.io/badge/React_Router-7.18-CA4245?logo=reactrouter&logoColor=white)
+![React: 19.3](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=61DAFB)
+![TypeScript: 6.0](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
+![Vite: 8.4](https://img.shields.io/badge/Vite-8.4-646CFF?logo=vite&logoColor=white)
+![MUI: 9.6](https://img.shields.io/badge/MUI-9.6-007FFF?logo=mui&logoColor=white)
+![Prisma: 6.19](https://img.shields.io/badge/Prisma-6.19-2D3748?logo=prisma&logoColor=white)
+![MongoDB: Atlas](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
+![Node: >=22.12](https://img.shields.io/badge/Node-%3E%3D22.12-5FA04E?logo=nodedotjs&logoColor=white)
+![Zod: 4.6](https://img.shields.io/badge/Zod-4.6-408AFF?logo=zod&logoColor=white)
+![React Hook Form: 7.92](https://img.shields.io/badge/React_Hook_Form-7.92-EC5990?logo=reacthookform&logoColor=white)
+![TanStack Query: 5.108](https://img.shields.io/badge/TanStack_Query-5.108-FF4154?logo=reactquery&logoColor=white)
+![Zustand: 5.1](https://img.shields.io/badge/Zustand-5.1-433E38)
+![Recharts: 3.11](https://img.shields.io/badge/Recharts-3.11-22B5BF)
+![Radix UI: themes](https://img.shields.io/badge/Radix_UI-themes-161618?logo=radixui&logoColor=white)
+![Motion: 12.42](https://img.shields.io/badge/Motion-12.42-8A6D00)
+![Leaflet: 1.9](https://img.shields.io/badge/Leaflet-1.9-199900?logo=leaflet&logoColor=white)
+![Luxon: 3.7](https://img.shields.io/badge/Luxon-3.7-4B5563)
+![Resend: email](https://img.shields.io/badge/Resend-email-000000?logo=resend&logoColor=white)
+![WorkOS: sign-in](https://img.shields.io/badge/WorkOS-sign--in-6363F1)
+![Sentry: monitored](https://img.shields.io/badge/Sentry-monitored-362D59?logo=sentry&logoColor=white)
+![Vercel: deployed](https://img.shields.io/badge/Vercel-deployed-000000?logo=vercel&logoColor=white)
+
 Ledger is Kevin's own take on finances: a personal money tracker, built and
 shaped by Kevin one feature at a time since October 2023.
 
@@ -45,7 +67,39 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 ## Demo
 
-# 🔗 [qu-finances-tracker-demo.vercel.app](https://qu-finances-tracker-demo.vercel.app)
+# 🔗 [https://qu-finances-tracker-demo.vercel.app](https://qu-finances-tracker-demo.vercel.app)
+
+## Project stats
+
+**Activity**
+
+![commits: 1,648](https://img.shields.io/badge/commits-1%2C648-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 179](https://img.shields.io/badge/pull_requests_merged-179-0E7C66?logo=github&logoColor=white)
+![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
+![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
+
+**Committers, highest to lowest**
+
+![🥇 Kevin: 1,056 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C056_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 592 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-592_commits-D97757?logo=claude&logoColor=white)
+
+**Releases**
+
+![latest release: v3.0.0 (August 2026)](https://img.shields.io/badge/latest_release-v3.0.0_%28August_2026%29-6D28D9?logo=github&logoColor=white)
+![v2.0.0: July 2026](https://img.shields.io/badge/v2.0.0-July_2026-4B5563)
+![v1.0.0: March 2025](https://img.shields.io/badge/v1.0.0-March_2025-4B5563)
+
+**Codebase**
+
+![lines of code: 120,152](https://img.shields.io/badge/lines_of_code-120%2C152-1D4ED8)
+![source files: 1,448](https://img.shields.io/badge/source_files-1%2C448-1D4ED8)
+![routes: 203](https://img.shields.io/badge/routes-203-1D4ED8?logo=reactrouter&logoColor=white)
+![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
+![server functions: 442](https://img.shields.io/badge/server_functions-442-1D4ED8)
+![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
+![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
+
+Counted from the private repository on December 22, 2026.
 
 ## Release notes
 
