@@ -48,6 +48,16 @@ fixed.
 
 **New**
 
+- Phone layout: every page fits a phone screen with no sideways scrolling. The
+  navigation opens as an overlay drawer, tables and money flow charts scroll
+  inside their own area, the month picker shows pictures only, and forms no
+  longer zoom the page in on an iPhone. The desktop layout is unchanged.
+- Install Ledger as an app: add it to a phone's home screen or install it from
+  a desktop browser, and it opens in its own window.
+- "Wrap table cell text" setting in Settings > Table: long cell text wraps onto
+  more lines instead of being cut off. Off by default.
+- The phone navigation shows the current month's spending, savings and income
+  against budget, above the figures for the year.
 - Year in review report under Dashboard > Reports: gold, silver and bronze
   banners for the top three of each section, standout expenses, a Filters
   dialog, annual income against output, money flow charts, monthly budget
@@ -77,6 +87,7 @@ fixed.
 
 **Improved**
 
+- Alternating row colors in tables are on by default. A saved choice is kept.
 - Dashboard look back: a short formula beside each row, and an even split
   between the chart and the figures on wide screens.
 - Reports: money flow charts name the accounts they leave out.
@@ -93,6 +104,7 @@ fixed.
 
 **Fixed**
 
+- Stacked filters and summary cards had no gap between them on narrow screens.
 - Expenses page crashed when sorting by Modifier.
 - Filter rows changed height, and moved the table, when a filter was turned on.
 - Settings content shifted when moving between sections.
