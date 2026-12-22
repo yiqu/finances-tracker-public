@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,648](https://img.shields.io/badge/commits-1%2C648-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 179](https://img.shields.io/badge/pull_requests_merged-179-0E7C66?logo=github&logoColor=white)
+![commits: 1,656](https://img.shields.io/badge/commits-1%2C656-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 180](https://img.shields.io/badge/pull_requests_merged-180-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,056 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C056_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 592 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-592_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,057 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C057_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 599 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-599_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 120,152](https://img.shields.io/badge/lines_of_code-120%2C152-1D4ED8)
-![source files: 1,448](https://img.shields.io/badge/source_files-1%2C448-1D4ED8)
+![lines of code: 121,549](https://img.shields.io/badge/lines_of_code-121%2C549-1D4ED8)
+![source files: 1,464](https://img.shields.io/badge/source_files-1%2C464-1D4ED8)
 ![routes: 203](https://img.shields.io/badge/routes-203-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 442](https://img.shields.io/badge/server_functions-442-1D4ED8)
+![server functions: 460](https://img.shields.io/badge/server_functions-460-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,14 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Public demo mode: the demo opens without a sign-in. Settings > Account
+  shows a "Public demo" notice in place of the name picker, explaining that the
+  data is made up and shared by every visitor.
+- ✨ Demo data generator in Settings > Admin on the demo: choose how many
+  expenses, income entries, savings deposits, accounts and categories to add,
+  and it fills in a made-up household's finances dated across the past 12
+  months. It asks for a code first, and it only adds: nothing already there is
+  changed or removed.
 - ✨ Phone layout: every page fits a phone screen with no sideways scrolling.
   The navigation opens as an overlay drawer, tables and money flow charts
   scroll inside their own area, the month picker shows pictures only, and forms
