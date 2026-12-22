@@ -1,4 +1,4 @@
-# Ledger
+# Finances Tracker
 
 ![React Router: 7.18](https://img.shields.io/badge/React_Router-7.18-CA4245?logo=reactrouter&logoColor=white)
 ![React: 19.3](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=61DAFB)
@@ -22,7 +22,7 @@
 ![Sentry: monitored](https://img.shields.io/badge/Sentry-monitored-362D59?logo=sentry&logoColor=white)
 ![Vercel: deployed](https://img.shields.io/badge/Vercel-deployed-000000?logo=vercel&logoColor=white)
 
-Ledger is Kevin's own take on finances: a personal money tracker, built and
+Finances Tracker is Kevin's own take on finances: a personal money tracker, built and
 shaped by Kevin one feature at a time since October 2023.
 
 It keeps every expense, income entry and savings deposit in one place, sets
@@ -32,13 +32,13 @@ how does this year compare with the last ones?
 
 ## About this repository
 
-> **The real Ledger repository is private. This one is public for tracking
+> **The real Finances Tracker repository is private. This one is public for tracking
 > purposes and PR purposes only.**
 
 This repository holds the project overview and the release notes only. The
 application's source code is private and is never published here.
 
-## What Ledger does
+## What Finances Tracker does
 
 - **Expenses**: a searchable, filterable and sortable table of every expense,
   with accounts, categories, payment methods, comments, tags and CSV export.
@@ -118,7 +118,7 @@ Newest first, all the way back to the first commit.
   The navigation opens as an overlay drawer, tables and money flow charts
   scroll inside their own area, the month picker shows pictures only, and forms
   no longer zoom the page in on an iPhone. The desktop layout is unchanged.
-- ✨ Install Ledger as an app: add it to a phone's home screen or install it
+- ✨ Install Finances Tracker as an app: add it to a phone's home screen or install it
   from a desktop browser, and it opens in its own window.
 - ✨ "Wrap table cell text" setting in Settings > Table: long cell text wraps
   onto more lines instead of being cut off. Off by default.
