@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,683](https://img.shields.io/badge/commits-1%2C683-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 188](https://img.shields.io/badge/pull_requests_merged-188-0E7C66?logo=github&logoColor=white)
+![commits: 1,688](https://img.shields.io/badge/commits-1%2C688-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 189](https://img.shields.io/badge/pull_requests_merged-189-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,065 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C065_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 618 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-618_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,066 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C066_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 622 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-622_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,019](https://img.shields.io/badge/lines_of_code-123%2C019-1D4ED8)
+![lines of code: 123,041](https://img.shields.io/badge/lines_of_code-123%2C041-1D4ED8)
 ![source files: 1,503](https://img.shields.io/badge/source_files-1%2C503-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
@@ -168,6 +168,8 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Release Notes page: each date also shows how long ago it was, in
+  parentheses, such as "(3 days ago)".
 - 🔄 Dark mode: the add and edit windows for expenses, income entries, savings
   deposits and tags have a darker background in place of the washed-out gray.
 - 🔄 Alternating row colors in tables are on by default. A saved choice is kept.
