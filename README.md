@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,692](https://img.shields.io/badge/commits-1%2C692-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 190](https://img.shields.io/badge/pull_requests_merged-190-0E7C66?logo=github&logoColor=white)
+![commits: 1,694](https://img.shields.io/badge/commits-1%2C694-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 191](https://img.shields.io/badge/pull_requests_merged-191-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,067 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C067_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 625 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-625_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,068 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C068_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 626 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-626_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,454](https://img.shields.io/badge/lines_of_code-123%2C454-1D4ED8)
+![lines of code: 123,468](https://img.shields.io/badge/lines_of_code-123%2C468-1D4ED8)
 ![source files: 1,511](https://img.shields.io/badge/source_files-1%2C511-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
@@ -173,6 +173,8 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Release Notes page: each author's commit count badge also shows their share
+  of all commits, such as "(63%)".
 - 🔄 Release Notes page: each date also shows how long ago it was, in
   parentheses, such as "(3 days ago)".
 - 🔄 Dark mode: the add and edit windows for expenses, income entries, savings
@@ -189,6 +191,10 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Release Notes page: two keyboard fixes for the heat chart. Alt or Cmd with
+  an arrow key works as the browser's Back and Forward shortcut again while a
+  day is selected, and the chart stays reachable with the Tab key on a page left
+  open into a new week.
 - 🐛 Theme set to follow the device: after switching to it, the app could fall
   back to light on the next page change even though the device was in dark
   mode. It now stays on the device's setting.
