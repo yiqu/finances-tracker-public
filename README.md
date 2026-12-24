@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,688](https://img.shields.io/badge/commits-1%2C688-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 189](https://img.shields.io/badge/pull_requests_merged-189-0E7C66?logo=github&logoColor=white)
+![commits: 1,692](https://img.shields.io/badge/commits-1%2C692-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 190](https://img.shields.io/badge/pull_requests_merged-190-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,066 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C066_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 622 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-622_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,067 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C067_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 625 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-625_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,041](https://img.shields.io/badge/lines_of_code-123%2C041-1D4ED8)
-![source files: 1,503](https://img.shields.io/badge/source_files-1%2C503-1D4ED8)
+![lines of code: 123,454](https://img.shields.io/badge/lines_of_code-123%2C454-1D4ED8)
+![source files: 1,511](https://img.shields.io/badge/source_files-1%2C511-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 467](https://img.shields.io/badge/server_functions-467-1D4ED8)
+![server functions: 468](https://img.shields.io/badge/server_functions-468-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,11 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Release Notes page: a heat chart of the past year above the table, one
+  square per day, colored by who made that day's changes. Each author keeps one
+  color, the same as on their commit count badge. A day shared by more than one
+  author is a blend of their colors, with more of the square going to whoever
+  made more of the changes. Hover or tap a square for the counts.
 - ✨ Update notice: when a newer version of Finances Tracker goes live while the
   app is open, a notice appears the next time you come back to it. It does not
   time out: it stays until you tap Update, which reloads the app on the new
