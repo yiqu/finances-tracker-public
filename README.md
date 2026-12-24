@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,699](https://img.shields.io/badge/commits-1%2C699-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 193](https://img.shields.io/badge/pull_requests_merged-193-0E7C66?logo=github&logoColor=white)
+![commits: 1,704](https://img.shields.io/badge/commits-1%2C704-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 194](https://img.shields.io/badge/pull_requests_merged-194-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,070 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C070_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 629 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-629_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,071 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C071_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 633 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-633_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,476](https://img.shields.io/badge/lines_of_code-123%2C476-1D4ED8)
+![lines of code: 123,493](https://img.shields.io/badge/lines_of_code-123%2C493-1D4ED8)
 ![source files: 1,512](https://img.shields.io/badge/source_files-1%2C512-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
@@ -114,6 +114,9 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Dashboard: the Metric Type dropdown on the "Look back" and "Last N years"
+  charts has a new option, "Expenses (regular + paid out of savings)". It plots
+  every expense, whether it was paid the regular way or out of savings.
 - ✨ Release Notes page: a heat chart of the past year above the table, one
   square per day, colored by who made that day's changes. Each author keeps one
   color, the same as on their commit count badge. A day shared by more than one
