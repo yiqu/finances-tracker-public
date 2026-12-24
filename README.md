@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,696](https://img.shields.io/badge/commits-1%2C696-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 192](https://img.shields.io/badge/pull_requests_merged-192-0E7C66?logo=github&logoColor=white)
+![commits: 1,699](https://img.shields.io/badge/commits-1%2C699-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 193](https://img.shields.io/badge/pull_requests_merged-193-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,069 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C069_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 627 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-627_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,070 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C070_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 629 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-629_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,8 +91,8 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,468](https://img.shields.io/badge/lines_of_code-123%2C468-1D4ED8)
-![source files: 1,511](https://img.shields.io/badge/source_files-1%2C511-1D4ED8)
+![lines of code: 123,476](https://img.shields.io/badge/lines_of_code-123%2C476-1D4ED8)
+![source files: 1,512](https://img.shields.io/badge/source_files-1%2C512-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 468](https://img.shields.io/badge/server_functions-468-1D4ED8)
@@ -195,6 +195,10 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 The question mark help icons did nothing when tapped on a phone, because
+  their cards only opened on hover. They now open with a click or tap, and close
+  with a second click or tap, a click anywhere else or the Escape key. A card
+  never runs wider than the screen.
 - 🐛 Release Notes page: two keyboard fixes for the heat chart. Alt or Cmd with
   an arrow key works as the browser's Back and Forward shortcut again while a
   day is selected, and the chart stays reachable with the Tab key on a page left
