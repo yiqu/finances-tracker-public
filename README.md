@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,712](https://img.shields.io/badge/commits-1%2C712-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 196](https://img.shields.io/badge/pull_requests_merged-196-0E7C66?logo=github&logoColor=white)
+![commits: 1,717](https://img.shields.io/badge/commits-1%2C717-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 198](https://img.shields.io/badge/pull_requests_merged-198-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,073 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C073_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 639 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-639_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,075 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C075_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 642 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-642_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,492](https://img.shields.io/badge/lines_of_code-123%2C492-1D4ED8)
+![lines of code: 123,525](https://img.shields.io/badge/lines_of_code-123%2C525-1D4ED8)
 ![source files: 1,513](https://img.shields.io/badge/source_files-1%2C513-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
@@ -99,7 +99,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 24, 2026.
+Counted from the private repository on December 25, 2026.
 
 ## Release notes
 
@@ -176,6 +176,10 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Year in review money flows on a phone: the names of categories, accounts,
+  savings accounts and income sources show in full, wrapping onto more lines
+  instead of being cut off with "…". The percentage under each amount now reads
+  "of budget" in full, so it is clear what the number means.
 - 🔄 Explainer cards open with a click or tap instead of on hover, so they work
   on a phone: budget progress bars, dashboard look back rows and budget track
   record cells, the "i" icons in the budget tables, comments and notes that are
