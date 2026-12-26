@@ -227,6 +227,9 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Sign-in is now checked in one place, before any page loads and before
+  anything is saved or deleted, so no part of the app can be reached without
+  signing in. The public demo still opens without a sign-in.
 - 🐛 Dollar amounts use one font everywhere. Amounts shown in card headings,
   such as the Income and Output totals in Year in review, were drawn in a
   different font with the digits spaced far apart; they now match the amounts
