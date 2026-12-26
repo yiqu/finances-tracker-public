@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,717](https://img.shields.io/badge/commits-1%2C717-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 198](https://img.shields.io/badge/pull_requests_merged-198-0E7C66?logo=github&logoColor=white)
+![commits: 1,728](https://img.shields.io/badge/commits-1%2C728-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 199](https://img.shields.io/badge/pull_requests_merged-199-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,075 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C075_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 642 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-642_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,076 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C076_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 652 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-652_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,8 +91,8 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,525](https://img.shields.io/badge/lines_of_code-123%2C525-1D4ED8)
-![source files: 1,513](https://img.shields.io/badge/source_files-1%2C513-1D4ED8)
+![lines of code: 123,491](https://img.shields.io/badge/lines_of_code-123%2C491-1D4ED8)
+![source files: 1,514](https://img.shields.io/badge/source_files-1%2C514-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 468](https://img.shields.io/badge/server_functions-468-1D4ED8)
@@ -176,6 +176,15 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 The spending, savings and income summaries in the top bar and in the side
+  menu always show their amounts with two decimal places, whole dollars
+  included, so they line up.
+- 🔄 Dollar amounts stop at cents. Every field that takes a dollar amount now
+  uses the same currency input, which formats the amount as you type and does
+  not accept a third decimal place; that includes the budget fields on the
+  Budgets table and on the category, income and savings pages. An amount is
+  never shown with more than two decimal places, and saving one with more is
+  refused.
 - 🔄 Year in review money flows on a phone: the names of categories, accounts,
   savings accounts and income sources show in full, wrapping onto more lines
   instead of being cut off with "…". The percentage under each amount now reads
@@ -218,6 +227,11 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Dollar amounts use one font everywhere. Amounts shown in card headings,
+  such as the Income and Output totals in Year in review, were drawn in a
+  different font with the digits spaced far apart; they now match the amounts
+  around them. A few older displays also gained thousands separators, and a
+  negative amount now shows its minus sign before the dollar sign.
 - 🐛 The question mark help icons did nothing when tapped on a phone, because
   their cards only opened on hover. They now open with a click or tap, and close
   with a second click or tap, a click anywhere else or the Escape key. A card
