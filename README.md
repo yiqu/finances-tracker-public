@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,809](https://img.shields.io/badge/commits-1%2C809-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 208](https://img.shields.io/badge/pull_requests_merged-208-0E7C66?logo=github&logoColor=white)
+![commits: 1,811](https://img.shields.io/badge/commits-1%2C811-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 209](https://img.shields.io/badge/pull_requests_merged-209-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,085 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C085_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 724 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-724_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,086 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C086_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 725 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-725_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -218,6 +218,10 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 The Update button on the "A new version is available" notice and the
+  "Refresh app" button in the version popover now dim a little after they are
+  pressed, so it is clear the press was taken. The label and the spinner stay
+  readable, and more presses do nothing while the app reloads.
 - 🔄 Release Notes page: under the commit counts, the page now shows when the
   first commit was made and when the latest one was, each with how long ago. The
   heat chart now goes all the way back to the first commit instead of the last
