@@ -22,8 +22,8 @@
 ![Sentry: monitored](https://img.shields.io/badge/Sentry-monitored-362D59?logo=sentry&logoColor=white)
 ![Vercel: deployed](https://img.shields.io/badge/Vercel-deployed-000000?logo=vercel&logoColor=white)
 
-Finances Tracker is Kevin's own take on finances: a personal money tracker, built and
-shaped by Kevin one feature at a time since October 2023.
+Finances Tracker is a personal money tracker, built and shaped one feature at a
+time since October 2023.
 
 It keeps every expense, income entry and savings deposit in one place, sets
 budgets against them, and turns the numbers into a dashboard that answers the
