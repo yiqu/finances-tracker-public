@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,783](https://img.shields.io/badge/commits-1%2C783-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 206](https://img.shields.io/badge/pull_requests_merged-206-0E7C66?logo=github&logoColor=white)
+![commits: 1,804](https://img.shields.io/badge/commits-1%2C804-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 207](https://img.shields.io/badge/pull_requests_merged-207-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,083 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C083_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 700 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-700_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,084 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C084_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 720 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-720_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 126,662](https://img.shields.io/badge/lines_of_code-126%2C662-1D4ED8)
-![source files: 1,576](https://img.shields.io/badge/source_files-1%2C576-1D4ED8)
-![routes: 210](https://img.shields.io/badge/routes-210-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 128,298](https://img.shields.io/badge/lines_of_code-128%2C298-1D4ED8)
+![source files: 1,613](https://img.shields.io/badge/source_files-1%2C613-1D4ED8)
+![routes: 222](https://img.shields.io/badge/routes-222-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 476](https://img.shields.io/badge/server_functions-476-1D4ED8)
+![server functions: 484](https://img.shields.io/badge/server_functions-484-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,13 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Budgets: every month's budget now has its own page, for categories, income
+  accounts and savings accounts. It shows the budget, what was spent, received or
+  saved against it, a progress bar, what is left or over, the same month last year
+  and the year so far, with tabs for that month's entries and for the history of
+  changes to that budget. Edit, delete or set the budget from the top bar. Budget
+  amounts on the Budgets tables, the category summary and the Recent tab now open
+  this page, and the link keeps working after the budget is changed.
 - ✨ Income entry page: every income entry now has its own page. Click an entry's
   amount to open it, wherever a single entry is listed: the income tables, the
   dashboard's month income line, and the entry lists that pop up on the Budgets
