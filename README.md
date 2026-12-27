@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,811](https://img.shields.io/badge/commits-1%2C811-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 209](https://img.shields.io/badge/pull_requests_merged-209-0E7C66?logo=github&logoColor=white)
+![commits: 1,815](https://img.shields.io/badge/commits-1%2C815-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 210](https://img.shields.io/badge/pull_requests_merged-210-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,086 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C086_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 725 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-725_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,087 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C087_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 728 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-728_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,9 +91,9 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 128,366](https://img.shields.io/badge/lines_of_code-128%2C366-1D4ED8)
-![source files: 1,614](https://img.shields.io/badge/source_files-1%2C614-1D4ED8)
-![routes: 222](https://img.shields.io/badge/routes-222-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 128,408](https://img.shields.io/badge/lines_of_code-128%2C408-1D4ED8)
+![source files: 1,617](https://img.shields.io/badge/source_files-1%2C617-1D4ED8)
+![routes: 224](https://img.shields.io/badge/routes-224-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 486](https://img.shields.io/badge/server_functions-486-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
@@ -218,6 +218,12 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 New History page in the left navigation. It is the activity log that used to
+  be the dashboard Recent tab: every add, edit and delete, newest first, with who
+  did it, and the same filters. Old links to the Recent tab open the History page.
+  The left navigation is regrouped: Dashboard sits on its own, Multi Add joins
+  Notes, Tags and History, Notifications sits with Settings and Metadata, and
+  Release Notes has its own section at the bottom.
 - 🔄 The Update button on the "A new version is available" notice and the
   "Refresh app" button in the version popover now dim a little after they are
   pressed, so it is clear the press was taken. The label and the spinner stay
