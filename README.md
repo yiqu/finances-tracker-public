@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,738](https://img.shields.io/badge/commits-1%2C738-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 201](https://img.shields.io/badge/pull_requests_merged-201-0E7C66?logo=github&logoColor=white)
+![commits: 1,752](https://img.shields.io/badge/commits-1%2C752-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 202](https://img.shields.io/badge/pull_requests_merged-202-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,078 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C078_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 660 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-660_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,079 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C079_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 673 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-673_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 123,708](https://img.shields.io/badge/lines_of_code-123%2C708-1D4ED8)
-![source files: 1,518](https://img.shields.io/badge/source_files-1%2C518-1D4ED8)
+![lines of code: 124,822](https://img.shields.io/badge/lines_of_code-124%2C822-1D4ED8)
+![source files: 1,538](https://img.shields.io/badge/source_files-1%2C538-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
-![database models: 27](https://img.shields.io/badge/database_models-27-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 470](https://img.shields.io/badge/server_functions-470-1D4ED8)
+![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
+![server functions: 469](https://img.shields.io/badge/server_functions-469-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,15 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Dashboard Recent tab is now an activity log. Adds, edits and deletes are
+  listed newest first with who did them, what they were, and for an edit what
+  changed, such as the old and new amount. It covers expenses and their
+  comments, income entries, savings deposits, accounts, categories, budgets,
+  income sources, savings accounts, payment methods, tags and notes. Filter by
+  person, type or action, page through the full history, and click an entry's ID
+  to open it. A deleted entry stays in the log, with its ID shown as plain text.
+  When no user is picked, the Who column shows the signed-in email instead. The
+  log starts with this release: earlier changes are not listed.
 - ✨ Dashboard: the Metric Type dropdown on the "Look back" and "Last N years"
   charts has a new option, "Expenses (regular + paid out of savings)". It plots
   every expense, whether it was paid the regular way or out of savings.
