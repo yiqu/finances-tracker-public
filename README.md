@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,755](https://img.shields.io/badge/commits-1%2C755-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 203](https://img.shields.io/badge/pull_requests_merged-203-0E7C66?logo=github&logoColor=white)
+![commits: 1,761](https://img.shields.io/badge/commits-1%2C761-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 204](https://img.shields.io/badge/pull_requests_merged-204-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,080 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C080_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 675 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-675_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,081 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C081_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 680 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-680_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -236,6 +236,19 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 The Update button on the "A new version is available" notice and the
+  "Refresh app" button in the version popover keep their label while the app
+  reloads. The label used to disappear behind the loading spinner. The spinner
+  now sits beside the label and the button keeps its colors, in light and dark
+  mode.
+- ✨ Settings > Admin has a new "User settings" card. It shows the saved table,
+  date and default settings of each person who has signed in: pick a user,
+  change any setting with the same switches and dropdowns as the Settings
+  pages, and save. A setting the person never saved is marked as using the
+  default. Every change to these settings is now logged on the dashboard Recent
+  tab under the new type "User Settings", with each changed setting's old and
+  new value, whether it was made on the Settings pages or for someone else from
+  this card. A change made for another person reaches them within an hour.
 - 🐛 Settings > Admin: when a request does not get through, for example on a
   dropped phone connection, the page no longer turns into an error page. The
   card or the code dialog stays open and says the server could not be reached,
