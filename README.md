@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,761](https://img.shields.io/badge/commits-1%2C761-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 204](https://img.shields.io/badge/pull_requests_merged-204-0E7C66?logo=github&logoColor=white)
+![commits: 1,766](https://img.shields.io/badge/commits-1%2C766-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 205](https://img.shields.io/badge/pull_requests_merged-205-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,081 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C081_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 680 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-680_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,082 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C082_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 684 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-684_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 124,822](https://img.shields.io/badge/lines_of_code-124%2C822-1D4ED8)
-![source files: 1,538](https://img.shields.io/badge/source_files-1%2C538-1D4ED8)
+![lines of code: 125,508](https://img.shields.io/badge/lines_of_code-125%2C508-1D4ED8)
+![source files: 1,551](https://img.shields.io/badge/source_files-1%2C551-1D4ED8)
 ![routes: 207](https://img.shields.io/badge/routes-207-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 469](https://img.shields.io/badge/server_functions-469-1D4ED8)
+![server functions: 472](https://img.shields.io/badge/server_functions-472-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -114,6 +114,9 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Phones: a small vibration after every successful save, edit or delete
+  anywhere in the app. Sorting a table and display choices stay silent. Android
+  phones vibrate. iPhones play a small tick where the iOS version allows it.
 - ✨ Settings > Admin has a new "User settings" card. It shows the saved table,
   date and default settings of each person who has signed in: pick a user,
   change any setting with the same switches and dropdowns as the Settings
