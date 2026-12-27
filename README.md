@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,804](https://img.shields.io/badge/commits-1%2C804-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 207](https://img.shields.io/badge/pull_requests_merged-207-0E7C66?logo=github&logoColor=white)
+![commits: 1,809](https://img.shields.io/badge/commits-1%2C809-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 208](https://img.shields.io/badge/pull_requests_merged-208-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,084 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C084_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 720 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-720_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,085 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C085_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 724 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-724_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 128,298](https://img.shields.io/badge/lines_of_code-128%2C298-1D4ED8)
-![source files: 1,613](https://img.shields.io/badge/source_files-1%2C613-1D4ED8)
+![lines of code: 128,366](https://img.shields.io/badge/lines_of_code-128%2C366-1D4ED8)
+![source files: 1,614](https://img.shields.io/badge/source_files-1%2C614-1D4ED8)
 ![routes: 222](https://img.shields.io/badge/routes-222-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 484](https://img.shields.io/badge/server_functions-484-1D4ED8)
+![server functions: 486](https://img.shields.io/badge/server_functions-486-1D4ED8)
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -218,6 +218,11 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Release Notes page: under the commit counts, the page now shows when the
+  first commit was made and when the latest one was, each with how long ago. The
+  heat chart now goes all the way back to the first commit instead of the last
+  year. It scrolls sideways in its own box, opens on the latest weeks, keeps the
+  weekday names in place while it scrolls, and marks each January with its year.
 - 🔄 The spending, savings and income summaries in the top bar and in the side
   menu always show their amounts with two decimal places, whole dollars
   included, so they line up.
