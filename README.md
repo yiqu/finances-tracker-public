@@ -114,6 +114,14 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Settings > Admin has a new "User settings" card. It shows the saved table,
+  date and default settings of each person who has signed in: pick a user,
+  change any setting with the same switches and dropdowns as the Settings
+  pages, and save. A setting the person never saved is marked as using the
+  default. Every change to these settings is now logged on the dashboard Recent
+  tab under the new type "User Settings", with each changed setting's old and
+  new value, whether it was made on the Settings pages or for someone else from
+  this card. A change made for another person reaches them within an hour.
 - ✨ Dashboard Recent tab is now an activity log. Adds, edits and deletes are
   listed newest first with who did them, what they were, and for an edit what
   changed, such as the old and new amount. It covers expenses and their
@@ -241,14 +249,6 @@ Newest first, all the way back to the first commit.
   reloads. The label used to disappear behind the loading spinner. The spinner
   now sits beside the label and the button keeps its colors, in light and dark
   mode.
-- ✨ Settings > Admin has a new "User settings" card. It shows the saved table,
-  date and default settings of each person who has signed in: pick a user,
-  change any setting with the same switches and dropdowns as the Settings
-  pages, and save. A setting the person never saved is marked as using the
-  default. Every change to these settings is now logged on the dashboard Recent
-  tab under the new type "User Settings", with each changed setting's old and
-  new value, whether it was made on the Settings pages or for someone else from
-  this card. A change made for another person reaches them within an hour.
 - 🐛 Settings > Admin: when a request does not get through, for example on a
   dropped phone connection, the page no longer turns into an error page. The
   card or the code dialog stays open and says the server could not be reached,
