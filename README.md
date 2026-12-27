@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,815](https://img.shields.io/badge/commits-1%2C815-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 210](https://img.shields.io/badge/pull_requests_merged-210-0E7C66?logo=github&logoColor=white)
+![commits: 1,825](https://img.shields.io/badge/commits-1%2C825-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 211](https://img.shields.io/badge/pull_requests_merged-211-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,087 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C087_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 728 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-728_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,088 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C088_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 737 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-737_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,12 +91,12 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 128,408](https://img.shields.io/badge/lines_of_code-128%2C408-1D4ED8)
-![source files: 1,617](https://img.shields.io/badge/source_files-1%2C617-1D4ED8)
+![lines of code: 128,594](https://img.shields.io/badge/lines_of_code-128%2C594-1D4ED8)
+![source files: 1,622](https://img.shields.io/badge/source_files-1%2C622-1D4ED8)
 ![routes: 224](https://img.shields.io/badge/routes-224-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 486](https://img.shields.io/badge/server_functions-486-1D4ED8)
-![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
+![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
 Counted from the private repository on December 27, 2026.
@@ -218,6 +218,17 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Deleting from a table: the trash button now opens the app's own confirmation
+  dialog instead of the browser's popup, on every table and page with a delete
+  button. The dialog says what is about to be deleted, with its name, amount and
+  date or month where it has them. Cancel is selected when the dialog opens, so
+  pressing Enter by accident deletes nothing. On iPhones a delete now gives its
+  tick once, on the dialog's Delete button.
+- 🔄 iPhones: every Save, Update and Delete button now gives a small tick at the
+  moment it is tapped, on settings, budgets and everywhere else. iPhones do not
+  allow a tick after the save has finished, so the earlier one stayed silent on
+  current iOS versions. Android phones still vibrate after a successful save,
+  edit or delete.
 - 🔄 New History page in the left navigation. It is the activity log that used to
   be the dashboard Recent tab: every add, edit and delete, newest first, with who
   did it, and the same filters. Old links to the Recent tab open the History page.
