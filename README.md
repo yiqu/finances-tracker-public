@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,752](https://img.shields.io/badge/commits-1%2C752-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 202](https://img.shields.io/badge/pull_requests_merged-202-0E7C66?logo=github&logoColor=white)
+![commits: 1,755](https://img.shields.io/badge/commits-1%2C755-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 203](https://img.shields.io/badge/pull_requests_merged-203-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,079 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C079_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 673 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-673_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,080 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C080_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 675 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-675_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -99,7 +99,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 ![npm packages: 86](https://img.shields.io/badge/npm_packages-86-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 26, 2026.
+Counted from the private repository on December 27, 2026.
 
 ## Release notes
 
@@ -236,6 +236,10 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Settings > Admin: when a request does not get through, for example on a
+  dropped phone connection, the page no longer turns into an error page. The
+  card or the code dialog stays open and says the server could not be reached,
+  so you can try again.
 - 🐛 Tables: the "Wrap table cell text" setting now works the same in every
   table. With it on, text wraps and is never cut off. With it off, text stays on
   one line and ends in "…". Columns that show a dollar amount always wrap, so an
