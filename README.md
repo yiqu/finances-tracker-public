@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,868](https://img.shields.io/badge/commits-1%2C868-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 219](https://img.shields.io/badge/pull_requests_merged-219-0E7C66?logo=github&logoColor=white)
+![commits: 1,871](https://img.shields.io/badge/commits-1%2C871-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 220](https://img.shields.io/badge/pull_requests_merged-220-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,096 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C096_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 772 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-772_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,097 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C097_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 774 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-774_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,013](https://img.shields.io/badge/lines_of_code-129%2C013-1D4ED8)
+![lines of code: 129,019](https://img.shields.io/badge/lines_of_code-129%2C019-1D4ED8)
 ![source files: 1,655](https://img.shields.io/badge/source_files-1%2C655-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -230,6 +230,9 @@ Newest first, all the way back to the first commit.
   of each entry is now a link to that entry's details page: the expense, income
   entry, savings deposit or budget month. The amount of a deleted entry stays
   plain text, since its page is gone.
+- 🔄 On every details page, when the row of details under the title wraps onto a
+  second line, the lines sit closer together in Compact Mode and keep their roomier
+  spacing otherwise.
 - 🔄 Compact Mode now reaches more of the app. On every details page (accounts,
   categories, income accounts, savings accounts, tags, notes, expenses, payment
   methods, income entries, savings deposits and budget months) the header, the tabs, the sections
