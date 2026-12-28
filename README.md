@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,837](https://img.shields.io/badge/commits-1%2C837-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 213](https://img.shields.io/badge/pull_requests_merged-213-0E7C66?logo=github&logoColor=white)
+![commits: 1,843](https://img.shields.io/badge/commits-1%2C843-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 214](https://img.shields.io/badge/pull_requests_merged-214-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,090 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C090_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 747 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-747_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,091 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C091_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 752 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-752_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,11 +91,11 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 128,596](https://img.shields.io/badge/lines_of_code-128%2C596-1D4ED8)
-![source files: 1,623](https://img.shields.io/badge/source_files-1%2C623-1D4ED8)
-![routes: 224](https://img.shields.io/badge/routes-224-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 128,512](https://img.shields.io/badge/lines_of_code-128%2C512-1D4ED8)
+![source files: 1,634](https://img.shields.io/badge/source_files-1%2C634-1D4ED8)
+![routes: 227](https://img.shields.io/badge/routes-227-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
-![server functions: 486](https://img.shields.io/badge/server_functions-486-1D4ED8)
+![server functions: 489](https://img.shields.io/badge/server_functions-489-1D4ED8)
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
@@ -218,6 +218,18 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Expense page redesigned to match the other details pages: the amount and its
+  dates on one title line, then a row of plain text links to the account, category
+  and payment method, with the tags and who added or edited it, then tabs. Summary
+  shows how the expense compares and the spending around it. Savings, for an
+  expense paid from savings, says which savings account paid for it and shows that
+  account's balance and its month and year as plain number cards. Comments has the
+  add box and the list, and the new History tab lists the logged changes to the
+  expense and its comments. The card around the header is gone. Tags are the only
+  chips in that row, at the same size as in the tables, and the other chips in
+  details page headers (budget month, category and note) are now one size. The
+  expense page also opens faster, since it no longer loads the expenses table
+  behind it.
 - 🔄 Details pages: the title at the top of every details page now has the same
   size, weight and look, on a computer and on a phone. That covers accounts,
   categories, income accounts, savings accounts, tags, notes, expenses, payment
