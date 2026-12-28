@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,861](https://img.shields.io/badge/commits-1%2C861-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 217](https://img.shields.io/badge/pull_requests_merged-217-0E7C66?logo=github&logoColor=white)
+![commits: 1,865](https://img.shields.io/badge/commits-1%2C865-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 218](https://img.shields.io/badge/pull_requests_merged-218-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,094 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C094_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 767 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-767_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,095 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C095_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 770 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-770_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,007](https://img.shields.io/badge/lines_of_code-129%2C007-1D4ED8)
+![lines of code: 129,013](https://img.shields.io/badge/lines_of_code-129%2C013-1D4ED8)
 ![source files: 1,655](https://img.shields.io/badge/source_files-1%2C655-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -231,8 +231,8 @@ Newest first, all the way back to the first commit.
   entry, savings deposit or budget month. The amount of a deleted entry stays
   plain text, since its page is gone.
 - 🔄 Compact Mode now reaches more of the app. On every details page (accounts,
-  categories, income accounts, savings accounts, tags, notes, expenses, income
-  entries, savings deposits and budget months) the header, the tabs, the sections
+  categories, income accounts, savings accounts, tags, notes, expenses, payment
+  methods, income entries, savings deposits and budget months) the header, the tabs, the sections
   and the cards sit closer together. On the Dashboard, the number cards, their
   progress bars, the charts and the sections are smaller and closer together, on
   both the Summary and the Reports tab. The month cards on the Income summary are
@@ -332,6 +332,10 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Compact Mode follow-up: the Dashboard month groups no longer shift when they
+  finish loading, and the "Could not load" message on an expense card stays level
+  with its icon. Also, in the Dashboard's budgets by year table, the colored dot
+  in a column header no longer touches the column name.
 - 🐛 The current month's spending, savings and income summary was missing on
   medium-width screens, such as a phone held sideways, a tablet or a narrow
   window: the top bar hides it there and the side menu did not show it. The side
