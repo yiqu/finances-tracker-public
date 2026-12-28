@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,865](https://img.shields.io/badge/commits-1%2C865-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 218](https://img.shields.io/badge/pull_requests_merged-218-0E7C66?logo=github&logoColor=white)
+![commits: 1,868](https://img.shields.io/badge/commits-1%2C868-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 219](https://img.shields.io/badge/pull_requests_merged-219-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,095 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C095_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 770 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-770_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,096 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C096_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 772 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-772_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -332,6 +332,12 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Editing an expense that has more than one comment no longer merges them
+  into a single comment with stray separator characters between them. Each
+  comment stays its own after the save. A comment that contains a comma is no
+  longer cut into pieces by an edit either. Removing every comment from an
+  expense in the edit dialog now really removes them, where the old comments
+  used to stay. A comment box left empty is no longer saved as a blank comment.
 - 🐛 Compact Mode follow-up: the Dashboard month groups no longer shift when they
   finish loading, and the "Could not load" message on an expense card stays level
   with its icon. Also, in the Dashboard's budgets by year table, the colored dot
