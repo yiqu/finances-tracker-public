@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,857](https://img.shields.io/badge/commits-1%2C857-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 215](https://img.shields.io/badge/pull_requests_merged-215-0E7C66?logo=github&logoColor=white)
+![commits: 1,859](https://img.shields.io/badge/commits-1%2C859-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 216](https://img.shields.io/badge/pull_requests_merged-216-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,092 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C092_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 765 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-765_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,093 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C093_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 766 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-766_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,8 +91,8 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 128,891](https://img.shields.io/badge/lines_of_code-128%2C891-1D4ED8)
-![source files: 1,647](https://img.shields.io/badge/source_files-1%2C647-1D4ED8)
+![lines of code: 128,990](https://img.shields.io/badge/lines_of_code-128%2C990-1D4ED8)
+![source files: 1,654](https://img.shields.io/badge/source_files-1%2C654-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 490](https://img.shields.io/badge/server_functions-490-1D4ED8)
@@ -226,6 +226,13 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Compact Mode now reaches more of the app. On every details page (accounts,
+  categories, income accounts, savings accounts, tags, notes, expenses, income
+  entries, savings deposits and budget months) the header, the tabs, the sections
+  and the cards sit closer together. On the Dashboard, the number cards, their
+  progress bars, the charts and the sections are smaller and closer together, on
+  both the Summary and the Reports tab. The month cards on the Income summary are
+  tighter too. Text sizes stay the same.
 - 🔄 Expense page redesigned to match the other details pages: the amount and its
   dates on one title line, then a row of plain text links to the account, category
   and payment method, with the tags and who added or edited it, then tabs. Summary
