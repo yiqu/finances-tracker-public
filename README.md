@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,885](https://img.shields.io/badge/commits-1%2C885-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 221](https://img.shields.io/badge/pull_requests_merged-221-0E7C66?logo=github&logoColor=white)
+![commits: 1,892](https://img.shields.io/badge/commits-1%2C892-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 222](https://img.shields.io/badge/pull_requests_merged-222-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,098 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C098_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 787 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-787_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,099 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C099_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 793 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-793_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,287](https://img.shields.io/badge/lines_of_code-129%2C287-1D4ED8)
+![lines of code: 129,307](https://img.shields.io/badge/lines_of_code-129%2C307-1D4ED8)
 ![source files: 1,660](https://img.shields.io/badge/source_files-1%2C660-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -99,7 +99,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 27, 2026.
+Counted from the private repository on December 28, 2026.
 
 ## Release notes
 
@@ -349,6 +349,17 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 In a narrow window, on a tablet or on a phone held sideways, 14 pages used
+  to scroll sideways because a row was wider than the space beside the side
+  menu. That covered the Dashboard, the Savings and Income pages, category,
+  account, savings account and income account pages, and payment method
+  settings. Those rows now wrap onto a second line, and the page stays put.
+  Tables still scroll in their own box. On a wide screen nothing changes.
+- 🐛 The year-by-year progress bars used to be only as wide as the text above
+  them. On a phone they now run the full width of their card, and on a
+  laptop-size screen they are a fixed width, about twice as wide as before.
+  That covers Spending by Years on a category page and the by-year budget cards
+  on the Income and Savings pages. On a wide monitor nothing changes.
 - 🐛 Editing an expense that has more than one comment no longer merges them
   into a single comment with stray separator characters between them. Each
   comment stays its own after the save. A comment that contains a comma is no
