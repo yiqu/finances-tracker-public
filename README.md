@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,899](https://img.shields.io/badge/commits-1%2C899-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 224](https://img.shields.io/badge/pull_requests_merged-224-0E7C66?logo=github&logoColor=white)
+![commits: 1,904](https://img.shields.io/badge/commits-1%2C904-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 225](https://img.shields.io/badge/pull_requests_merged-225-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,101 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C101_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 798 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-798_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,102 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C102_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 802 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-802_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,313](https://img.shields.io/badge/lines_of_code-129%2C313-1D4ED8)
+![lines of code: 129,316](https://img.shields.io/badge/lines_of_code-129%2C316-1D4ED8)
 ![source files: 1,660](https://img.shields.io/badge/source_files-1%2C660-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -349,6 +349,15 @@ Newest first, all the way back to the first commit.
 - 🔄 Compact mode also shrinks the Tags tab row, and every main page has the
   same tab row.
 - 🔄 Sign-ins last longer before asking again.
+- 🐛 Three table fixes, most visible on phones. On the Category List, with
+  "Wrap table cell text" turned on, the "Last year:" label under the
+  year-to-date total used to break into one letter per line and made every row
+  very tall. It now stays on one line beside its figure. On the History table,
+  and the History tabs of the expense and budget month pages, the Details
+  column is now much wider and the Type column narrower, so details read in a
+  few lines instead of a long narrow strip. Also on the Category List, the
+  small on-track ring beside the year-to-date total shows again: it had been
+  pushed out of its cell.
 - 🐛 The titles of the number cards, such as Current Balance, MTD Deposits,
   Budget Progress and Total Spent, were gray, and on the Savings and Categories
   pages that gray did not change with the theme, so it was hard to read in dark
