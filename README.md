@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,904](https://img.shields.io/badge/commits-1%2C904-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 225](https://img.shields.io/badge/pull_requests_merged-225-0E7C66?logo=github&logoColor=white)
+![commits: 1,920](https://img.shields.io/badge/commits-1%2C920-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 226](https://img.shields.io/badge/pull_requests_merged-226-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,102 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C102_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 802 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-802_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,103 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C103_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 817 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-817_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,15 +91,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,316](https://img.shields.io/badge/lines_of_code-129%2C316-1D4ED8)
-![source files: 1,660](https://img.shields.io/badge/source_files-1%2C660-1D4ED8)
+![lines of code: 129,339](https://img.shields.io/badge/lines_of_code-129%2C339-1D4ED8)
+![source files: 1,659](https://img.shields.io/badge/source_files-1%2C659-1D4ED8)
 ![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 491](https://img.shields.io/badge/server_functions-491-1D4ED8)
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 28, 2026.
+Counted from the private repository on December 29, 2026.
 
 ## Release notes
 
@@ -226,6 +226,16 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Green and red dollar amounts used to come in several different shades from
+  page to page, and the icon or label beside an amount often did not match it.
+  Every green or red dollar amount now uses one green and one red across the app,
+  in light and dark mode, and the icons and labels beside those amounts use the
+  same two colors. Budget progress bars and charts keep their own shading.
+- 🔄 On the number cards of the Savings and Categories pages, the small line under
+  the amount was a fixed gray that was hard to read in dark mode, and the card
+  icons were a mix of gray and unrelated colors. The small line now uses the
+  secondary text color, plain icons use the regular text color, and the plus and
+  minus icons match the green and red of their amounts.
 - 🔄 In the inbox card in the top bar and on the History page, the dollar amount
   of each entry is now a link to that entry's details page: the expense, income
   entry, savings deposit or budget month. The amount of a deleted entry stays
