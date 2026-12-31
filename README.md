@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,920](https://img.shields.io/badge/commits-1%2C920-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 226](https://img.shields.io/badge/pull_requests_merged-226-0E7C66?logo=github&logoColor=white)
+![commits: 1,927](https://img.shields.io/badge/commits-1%2C927-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 227](https://img.shields.io/badge/pull_requests_merged-227-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,103 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C103_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 817 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-817_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,104 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C104_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 823 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-823_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,15 +91,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,339](https://img.shields.io/badge/lines_of_code-129%2C339-1D4ED8)
-![source files: 1,659](https://img.shields.io/badge/source_files-1%2C659-1D4ED8)
-![routes: 228](https://img.shields.io/badge/routes-228-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 129,355](https://img.shields.io/badge/lines_of_code-129%2C355-1D4ED8)
+![source files: 1,666](https://img.shields.io/badge/source_files-1%2C666-1D4ED8)
+![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 491](https://img.shields.io/badge/server_functions-491-1D4ED8)
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 29, 2026.
+Counted from the private repository on December 31, 2026.
 
 ## Release notes
 
@@ -114,6 +114,12 @@ Newest first, all the way back to the first commit.
 
 ### December 2026
 
+- ✨ Settings has a new Pages section, the one place for the settings of each main
+  page, grouped by page. Its first setting, under Dashboard, shows or hides the
+  three charts on the Dashboard: Spending by Day, Spending by Category and
+  Budgeting by Category. The charts start hidden, so turn the switch on to see
+  them. It saves as soon as you flip the switch, with a short confirmation, and
+  it is saved to your account, so it follows you to your other devices.
 - ✨ New inbox button in the top bar, next to the avatar, on a computer and on a
   phone. Click or tap it for a card that shows how many actions were taken this
   month, split into added, deleted and updated, then the 15 most recent actions
@@ -226,6 +232,13 @@ Newest first, all the way back to the first commit.
   matching filtered Expenses view.
 - ✨ "Clear filters" button on Savings All Transactions and All Income.
 - ✨ Dialog save buttons show a spinner until the dialog closes.
+- 🔄 Settings: every switch and dropdown now saves the moment you change it, with a
+  short confirmation, and the Save buttons on those cards are gone. That covers
+  the Table, Dates and Defaults sections, the same way the new Pages section
+  works.
+- 🔄 Settings > Admin: the User settings card now saves each switch and dropdown the
+  moment you change it, with a short confirmation, and its Save button is gone.
+  In its user list, your own email is marked (me).
 - 🔄 Green and red dollar amounts used to come in several different shades from
   page to page, and the icon or label beside an amount often did not match it.
   Every green or red dollar amount now uses one green and one red across the app,
