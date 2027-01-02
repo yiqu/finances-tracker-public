@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,955](https://img.shields.io/badge/commits-1%2C955-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 234](https://img.shields.io/badge/pull_requests_merged-234-0E7C66?logo=github&logoColor=white)
+![commits: 1,961](https://img.shields.io/badge/commits-1%2C961-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 235](https://img.shields.io/badge/pull_requests_merged-235-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,111 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C111_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 844 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-844_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,112 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C112_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 849 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-849_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,642](https://img.shields.io/badge/lines_of_code-129%2C642-1D4ED8)
+![lines of code: 129,666](https://img.shields.io/badge/lines_of_code-129%2C666-1D4ED8)
 ![source files: 1,669](https://img.shields.io/badge/source_files-1%2C669-1D4ED8)
 ![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -103,7 +103,7 @@ Counted from the private repository on January 1, 2027.
 
 ## Release notes
 
-**459 commits in the last 30 days, and 28 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
+**465 commits in the last 30 days, and 34 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
 
@@ -111,6 +111,7 @@ Newest first, all the way back to the first commit. Dates and times are Eastern.
 
 | Type | Date | Description |
 | --- | --- | --- |
+| 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>11:29&nbsp;PM | Dashboard, Budgets — last N years: the year in progress now shows its full-year budget after "of", for Spending, Savings Deposits and Income, the same way the finished years do, so the years are easy to compare. The budget line in the three charts is the full-year budget too. The thumb and the difference still cover only the months so far, and the difference now says so, such as "under 1/27 budget". On every year, the difference now says "over" or "under" in words instead of a plus or minus sign. Click a cell to see both budgets. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>10:47&nbsp;PM | Dashboard > Reports, Money flows: in the two spending charts, each account name on the right side is now a link. It opens that account's page with the whole report year already selected, so a chart for 2026 opens the account on All '26. The account page counts every expense of the account for the year, including the ones paid from savings. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>10:12&nbsp;PM | Planner: the header row of each table, with the month names, now stays in view while you scroll down through that table, right under the totals at the top. When the next table comes up, its own header takes over. The header keeps lining up with its columns when the table is scrolled sideways, and it works the same on phones and in Compact Mode. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:28&nbsp;PM | Planner: typing amounts and scrolling the table sideways are much smoother, most of all once many months are filled in. The page no longer does work for the rows that are off screen, each amount field is lighter, and the totals at the top update right after a key press instead of holding it up. The Apply January, Clear all and Prefill buttons respond faster too. |
