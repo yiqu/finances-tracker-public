@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,948](https://img.shields.io/badge/commits-1%2C948-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 232](https://img.shields.io/badge/pull_requests_merged-232-0E7C66?logo=github&logoColor=white)
+![commits: 1,952](https://img.shields.io/badge/commits-1%2C952-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 233](https://img.shields.io/badge/pull_requests_merged-233-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,109 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C109_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 839 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-839_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,110 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C110_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 842 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-842_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,558](https://img.shields.io/badge/lines_of_code-129%2C558-1D4ED8)
+![lines of code: 129,612](https://img.shields.io/badge/lines_of_code-129%2C612-1D4ED8)
 ![source files: 1,669](https://img.shields.io/badge/source_files-1%2C669-1D4ED8)
 ![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -103,7 +103,7 @@ Counted from the private repository on January 1, 2027.
 
 ## Release notes
 
-**452 commits in the last 30 days, and 21 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
+**456 commits in the last 30 days, and 25 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
 
@@ -111,6 +111,7 @@ Newest first, all the way back to the first commit. Dates and times are Eastern.
 
 | Type | Date | Description |
 | --- | --- | --- |
+| 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>10:12&nbsp;PM | Planner: the header row of each table, with the month names, now stays in view while you scroll down through that table, right under the totals at the top. When the next table comes up, its own header takes over. The header keeps lining up with its columns when the table is scrolled sideways, and it works the same on phones and in Compact Mode. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:28&nbsp;PM | Planner: typing amounts and scrolling the table sideways are much smoother, most of all once many months are filled in. The page no longer does work for the rows that are off screen, each amount field is lighter, and the totals at the top update right after a key press instead of holding it up. The Apply January, Clear all and Prefill buttons respond faster too. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:23&nbsp;PM | Inbox card in the top bar: the action counts at the top now cover the last 30 days, counted back from the current time, instead of the current calendar month. The heading reads "Last 30 days". The list of the 15 most recent actions is unchanged. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>7:12&nbsp;PM | Income account page, Summary tab: the Incomes table can now be sorted by clicking a column header, and the sort is saved to your account like the other tables (it also shows under Settings > Table > Saved sorts). A new row above the table searches the entries by note, amount or date and filters them by tag, with a Clear filters button. The total, the budget bar and the Stats below keep covering the whole month or year while a search or filter is on. |
