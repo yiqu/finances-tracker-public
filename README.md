@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,927](https://img.shields.io/badge/commits-1%2C927-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 227](https://img.shields.io/badge/pull_requests_merged-227-0E7C66?logo=github&logoColor=white)
+![commits: 1,931](https://img.shields.io/badge/commits-1%2C931-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 228](https://img.shields.io/badge/pull_requests_merged-228-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
-![last commit: December 2026](https://img.shields.io/badge/last_commit-December_2026-0E7C66)
+![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,104 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C104_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 823 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-823_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,105 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C105_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 826 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-826_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -99,13 +99,19 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on December 31, 2026.
+Counted from the private repository on January 1, 2027.
 
 ## Release notes
 
-**431 commits in the last 30 days, and 0 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
+**435 commits in the last 30 days, and 4 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
+
+### January 2027
+
+| Type | Date | Description |
+| --- | --- | --- |
+| ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>4:26&nbsp;PM | Categories: with All selected for a year, the Spending Summary table has a new "Actual Spend per Month" column. It is the category's spending for the year divided by the months that have gone by: all 12 for a finished year, and the months so far, counting the current one, for the year in progress. The info button beside each amount opens a card that shows the division and how many months were used. The column can be sorted. |
 
 ### December 2026
 
