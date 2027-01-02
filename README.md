@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,974](https://img.shields.io/badge/commits-1%2C974-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 237](https://img.shields.io/badge/pull_requests_merged-237-0E7C66?logo=github&logoColor=white)
+![commits: 1,980](https://img.shields.io/badge/commits-1%2C980-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 238](https://img.shields.io/badge/pull_requests_merged-238-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,114 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C114_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 860 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-860_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,115 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C115_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 865 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-865_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,9 +91,9 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,863](https://img.shields.io/badge/lines_of_code-129%2C863-1D4ED8)
-![source files: 1,676](https://img.shields.io/badge/source_files-1%2C676-1D4ED8)
-![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
+![lines of code: 130,033](https://img.shields.io/badge/lines_of_code-130%2C033-1D4ED8)
+![source files: 1,678](https://img.shields.io/badge/source_files-1%2C678-1D4ED8)
+![routes: 231](https://img.shields.io/badge/routes-231-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 491](https://img.shields.io/badge/server_functions-491-1D4ED8)
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
@@ -103,7 +103,7 @@ Counted from the private repository on January 2, 2027.
 
 ## Release notes
 
-**478 commits in the last 30 days, and 47 commits so far in 2027** (2026 closed with 1,289). Counted on January 2, 2027.
+**484 commits in the last 30 days, and 53 commits so far in 2027** (2026 closed with 1,289). Counted on January 2, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
 
@@ -111,6 +111,8 @@ Newest first, all the way back to the first commit. Dates and times are Eastern.
 
 | Type | Date | Description |
 | --- | --- | --- |
+| ✨&nbsp;Feature | Jan&nbsp;2,&nbsp;2027<br>12:32&nbsp;AM | History: the table can now be sorted. Click the Date, Action or Type column header to sort by it, and click again to flip the order. The choice is saved per user, like the other tables, and shows under Settings > Table. Who, Details, Changes and Entry ID do not sort. |
+| 🐛&nbsp;Bug&nbsp;fix | Jan&nbsp;2,&nbsp;2027<br>12:32&nbsp;AM | History: the page now has the same side and bottom spacing as every other page. The table used to run to the edge of the page with no space under it. The repeated "History" title and its description line under the tab are gone, so the filters come right after the tab. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>11:29&nbsp;PM | Dashboard, Budgets — last N years: the year in progress now shows its full-year budget after "of", for Spending, Savings Deposits and Income, the same way the finished years do, so the years are easy to compare. The budget line in the three charts is the full-year budget too. The thumb and the difference still cover only the months so far, and the difference now says so, such as "under 1/27 budget". On every year, the difference now says "over" or "under" in words instead of a plus or minus sign. Click a cell to see both budgets. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>11:26&nbsp;PM | Dashboard > Reports: under the big income minus output figure there are two new lines, Budgeted income and Budgeted output. Budgeted output is the spending budget plus the savings deposit budget for the whole year, and shows the two parts in parentheses. |
 | 🐛&nbsp;Bug&nbsp;fix | Jan&nbsp;1,&nbsp;2027<br>11:17&nbsp;PM | Planner: two fixes for scrolling a table sideways. The month names in the header row used to trail a step behind their columns while the table was moving, so they shook and slid over the wrong columns. They now move together with the table. And scrolling no longer turns choppy while the "Budget plan saved" message, or any other pop-up message, is on screen. The messages look the same as before. |
