@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,965](https://img.shields.io/badge/commits-1%2C965-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 236](https://img.shields.io/badge/pull_requests_merged-236-0E7C66?logo=github&logoColor=white)
+![commits: 1,974](https://img.shields.io/badge/commits-1%2C974-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 237](https://img.shields.io/badge/pull_requests_merged-237-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,113 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C113_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 852 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-852_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,114 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C114_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 860 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-860_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,19 +91,19 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,732](https://img.shields.io/badge/lines_of_code-129%2C732-1D4ED8)
-![source files: 1,669](https://img.shields.io/badge/source_files-1%2C669-1D4ED8)
+![lines of code: 129,863](https://img.shields.io/badge/lines_of_code-129%2C863-1D4ED8)
+![source files: 1,676](https://img.shields.io/badge/source_files-1%2C676-1D4ED8)
 ![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
 ![server functions: 491](https://img.shields.io/badge/server_functions-491-1D4ED8)
 ![npm packages: 87](https://img.shields.io/badge/npm_packages-87-1D4ED8?logo=npm&logoColor=white)
 ![source code: private](https://img.shields.io/badge/source_code-private-B91C1C)
 
-Counted from the private repository on January 1, 2027.
+Counted from the private repository on January 2, 2027.
 
 ## Release notes
 
-**469 commits in the last 30 days, and 38 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
+**478 commits in the last 30 days, and 47 commits so far in 2027** (2026 closed with 1,289). Counted on January 2, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
 
@@ -112,8 +112,11 @@ Newest first, all the way back to the first commit. Dates and times are Eastern.
 | Type | Date | Description |
 | --- | --- | --- |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>11:29&nbsp;PM | Dashboard, Budgets — last N years: the year in progress now shows its full-year budget after "of", for Spending, Savings Deposits and Income, the same way the finished years do, so the years are easy to compare. The budget line in the three charts is the full-year budget too. The thumb and the difference still cover only the months so far, and the difference now says so, such as "under 1/27 budget". On every year, the difference now says "over" or "under" in words instead of a plus or minus sign. Click a cell to see both budgets. |
+| ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>11:26&nbsp;PM | Dashboard > Reports: under the big income minus output figure there are two new lines, Budgeted income and Budgeted output. Budgeted output is the spending budget plus the savings deposit budget for the whole year, and shows the two parts in parentheses. |
 | 🐛&nbsp;Bug&nbsp;fix | Jan&nbsp;1,&nbsp;2027<br>11:17&nbsp;PM | Planner: two fixes for scrolling a table sideways. The month names in the header row used to trail a step behind their columns while the table was moving, so they shook and slid over the wrong columns. They now move together with the table. And scrolling no longer turns choppy while the "Budget plan saved" message, or any other pop-up message, is on screen. The messages look the same as before. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>10:47&nbsp;PM | Dashboard > Reports, Money flows: in the two spending charts, each account name on the right side is now a link. It opens that account's page with the whole report year already selected, so a chart for 2026 opens the account on All '26. The account page counts every expense of the account for the year, including the ones paid from savings. |
+| ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>10:47&nbsp;PM | Dashboard > Reports: the Income and Output bars in Income vs. output now show the budget. Dotted gray lines mark where the budgets for the whole year fall on each bar, with the budget amount under each line. Income has one line, at the income budget. Output has two, one for each part of the bar: the spending budget, and the savings deposit budget measured from where spending ends. A line still shows when the budget is higher than the actual amount, and a year with no budget has no line. |
+| 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>10:47&nbsp;PM | Dashboard > Reports: the page now looks like the Summary page. Each part (Income vs. output, Money flows, Budget review, and the spending, deposits and income breakdowns) is a section with its title set into the top border, card titles and dollar amounts use the same sizes as on Summary, and the "Year in review" title and the year picker are back to the regular size. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>10:12&nbsp;PM | Planner: the header row of each table, with the month names, now stays in view while you scroll down through that table, right under the totals at the top. When the next table comes up, its own header takes over. The header keeps lining up with its columns when the table is scrolled sideways, and it works the same on phones and in Compact Mode. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:28&nbsp;PM | Planner: typing amounts and scrolling the table sideways are much smoother, most of all once many months are filled in. The page no longer does work for the rows that are off screen, each amount field is lighter, and the totals at the top update right after a key press instead of holding it up. The Apply January, Clear all and Prefill buttons respond faster too. |
 | 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:23&nbsp;PM | Inbox card in the top bar: the action counts at the top now cover the last 30 days, counted back from the current time, instead of the current calendar month. The heading reads "Last 30 days". The list of the 15 most recent actions is unchanged. |
