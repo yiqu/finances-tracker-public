@@ -73,15 +73,15 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Activity**
 
-![commits: 1,938](https://img.shields.io/badge/commits-1%2C938-0E7C66?logo=git&logoColor=white)
-![pull requests merged: 230](https://img.shields.io/badge/pull_requests_merged-230-0E7C66?logo=github&logoColor=white)
+![commits: 1,942](https://img.shields.io/badge/commits-1%2C942-0E7C66?logo=git&logoColor=white)
+![pull requests merged: 231](https://img.shields.io/badge/pull_requests_merged-231-0E7C66?logo=github&logoColor=white)
 ![project started: October 2023](https://img.shields.io/badge/project_started-October_2023-0E7C66)
 ![last commit: January 2027](https://img.shields.io/badge/last_commit-January_2027-0E7C66)
 
 **Committers, highest to lowest**
 
-![🥇 Kevin: 1,107 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C107_commits-B8860B?logo=github&logoColor=white)
-![🥈 Claude: 831 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-831_commits-D97757?logo=claude&logoColor=white)
+![🥇 Kevin: 1,108 commits](https://img.shields.io/badge/%F0%9F%A5%87_Kevin-1%2C108_commits-B8860B?logo=github&logoColor=white)
+![🥈 Claude: 834 commits](https://img.shields.io/badge/%F0%9F%A5%88_Claude-834_commits-D97757?logo=claude&logoColor=white)
 
 **Releases**
 
@@ -91,7 +91,7 @@ hosted on Vercel. All dates and times are shown in Eastern time.
 
 **Codebase**
 
-![lines of code: 129,514](https://img.shields.io/badge/lines_of_code-129%2C514-1D4ED8)
+![lines of code: 129,556](https://img.shields.io/badge/lines_of_code-129%2C556-1D4ED8)
 ![source files: 1,669](https://img.shields.io/badge/source_files-1%2C669-1D4ED8)
 ![routes: 229](https://img.shields.io/badge/routes-229-1D4ED8?logo=reactrouter&logoColor=white)
 ![database models: 28](https://img.shields.io/badge/database_models-28-1D4ED8?logo=prisma&logoColor=white)
@@ -103,7 +103,7 @@ Counted from the private repository on January 1, 2027.
 
 ## Release notes
 
-**442 commits in the last 30 days, and 11 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
+**446 commits in the last 30 days, and 15 commits so far in 2027** (2026 closed with 1,289). Counted on January 1, 2027.
 
 Newest first, all the way back to the first commit. Dates and times are Eastern.
 
@@ -111,6 +111,7 @@ Newest first, all the way back to the first commit. Dates and times are Eastern.
 
 | Type | Date | Description |
 | --- | --- | --- |
+| 🔄&nbsp;Update | Jan&nbsp;1,&nbsp;2027<br>7:28&nbsp;PM | Planner: typing amounts and scrolling the table sideways are much smoother, most of all once many months are filled in. The page no longer does work for the rows that are off screen, each amount field is lighter, and the totals at the top update right after a key press instead of holding it up. The Apply January, Clear all and Prefill buttons respond faster too. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>7:12&nbsp;PM | Income account page, Summary tab: the Incomes table can now be sorted by clicking a column header, and the sort is saved to your account like the other tables (it also shows under Settings > Table > Saved sorts). A new row above the table searches the entries by note, amount or date and filters them by tag, with a Clear filters button. The total, the budget bar and the Stats below keep covering the whole month or year while a search or filter is on. |
 | ✨&nbsp;Feature | Jan&nbsp;1,&nbsp;2027<br>4:26&nbsp;PM | Categories: with All selected for a year, the Spending Summary table has a new "Actual Spend per Month" column. It is the category's spending for the year divided by the months that have gone by: all 12 for a finished year, and the months so far, counting the current one, for the year in progress. The info button beside each amount opens a card that shows the division and how many months were used. The column can be sorted. |
 | 🐛&nbsp;Bug&nbsp;fix | Jan&nbsp;1,&nbsp;2027<br>4:13&nbsp;PM | Dollar amount fields: the clear (X) button now sits at the right edge of the field, so the amount has more room. In the Planner table the X used to sit well inside the field and cut off longer amounts. It is also a little smaller, and in the same place in every amount field across the app. |
